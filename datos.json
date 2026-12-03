@@ -1,13 +1,13 @@
 {
- "series_contadas": 2395,
+ "series_contadas": 2399,
  "meta_equipos": 20034,
- "fotos": 7747,
- "clientes": 1219,
- "ultima_lectura": "2026-12-03T21:17:53.000Z",
+ "fotos": 7761,
+ "clientes": 1222,
+ "ultima_lectura": "2026-12-03T21:55:31.000Z",
  "conciliacion": [
   {
    "estado": "EN_BASE",
-   "series": 1562
+   "series": 1566
   },
   {
    "estado": "NO_REGISTRADO",
@@ -275,9 +275,9 @@
   },
   {
    "dia": "2026-12-03",
-   "series_nuevas": 16,
-   "fotos": 64
+   "series_nuevas": 20,
+   "fotos": 78
   }
  ],
- "publicado_en": "2026-12-03T21:29:13.900Z"
+ "publicado_en": "2026-12-03T21:59:13.018Z"
 }
