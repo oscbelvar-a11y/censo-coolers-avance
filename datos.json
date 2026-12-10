@@ -1,9 +1,9 @@
 {
  "series_contadas": 2431,
  "meta_equipos": 20034,
- "fotos": 7915,
+ "fotos": 7916,
  "clientes": 1243,
- "ultima_lectura": "2026-12-09T21:09:26.000Z",
+ "ultima_lectura": "2026-12-10T21:48:04.000Z",
  "conciliacion": [
   {
    "estado": "EN_BASE",
@@ -297,7 +297,12 @@
    "dia": "2026-12-09",
    "series_nuevas": 0,
    "fotos": 2
+  },
+  {
+   "dia": "2026-12-10",
+   "series_nuevas": 0,
+   "fotos": 1
   }
  ],
- "publicado_en": "2026-12-10T01:14:13.438Z"
+ "publicado_en": "2026-12-10T21:59:11.617Z"
 }
